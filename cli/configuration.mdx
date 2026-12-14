@@ -320,7 +320,7 @@ swarms load-markdown --markdown-path ./agent.md
   In Swarms 15.0.3, passing a directory to `--markdown-path` fails with `Unsupported file type`. Load one file at a time.
 </Warning>
 
-`--concurrent` defaults to `true` and there is no `--no-concurrent` flag to disable it, so this flag is currently always on regardless of whether it's passed.
+Markdown files are loaded concurrently by default. Pass `--no-concurrent` to load them one at a time.
 
 ## Configuration Best Practices
 
